@@ -169,7 +169,8 @@ Each run writes a new directory under `stored/reports/`:
 - `differences_own.tsv`: differences without those explained by WORDS' guesses.
 - `lines.txt`: differing spellings with WORDS and library lines side by side.
 - `unmapped.tsv`: spellings that do not map, used for per-book counts.
-- `rules.tsv` and `forms_rebuilt.txt`: comparison rules and dictionary-form checks.
+- `rules.tsv` and `forms_rebuilt.txt`: comparison rules and dictionary-form checks. `forms_rebuilt.txt` lists the
+  oracle's own dictionary-form rebuilds that differ from WORDS: empty when its self-check passes.
 - `oracle`: the tested library revision and capture path.
 - `fixtures/`: the same reports for fixtures, outside book totals.
 

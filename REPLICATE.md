@@ -22,7 +22,8 @@ both from public sources and check them against `CAPTURES.sha256` and the record
     gnatmake -q -D obj -Isrc/latin_utils -Isrc/support_utils -Isrc/words_engine -Isrc/commands src/commands/words.adb -o bin/words)
    ```
 
-   The binary's sha256 should be `68c5d0b415e1537e8a64b5518cc99658a85c4439eb94c4dfa928c47e69c7b9a6`.
+   With GNAT 16.2.1 the binary's sha256 was `68c5d0b415e1537e8a64b5518cc99658a85c4439eb94c4dfa928c47e69c7b9a6`.
+   Another compiler or version can build a different binary; what has to match is WORDS' output, checked in step 4.
 
 3. **Capture.** Run WORDS over every book with the data it ran with (`words-5dd8ca5/data/`; `capture.sh` writes its
    own `WORD.MDV` and `WORD.MOD`):

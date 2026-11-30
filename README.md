@@ -34,7 +34,8 @@ Each folder has its own licence.
 `words-5dd8ca5/` is a plain copy of the `combined_fixes` branch of my fork
 [`ddd2951/whitakers-words`](https://github.com/ddd2951/whitakers-words/tree/combined_fixes) at `da6b35f`, with fixes
 #1 to #19 for the bugs the comparisons found. I didn't want to copy those bugs into whitakerLib just to get matching
-results.
+results. `5dd8ca5` is the commit in my own WORDS repo that the captures were made with; `da6b35f` is the same source,
+published on the fork as one commit.
 Some of these I sent upstream to [mk270/whitakers-words](https://github.com/mk270/whitakers-words/pulls?q=is%3Apr+author%3Addd2951),
 and they've been merged there.
 
