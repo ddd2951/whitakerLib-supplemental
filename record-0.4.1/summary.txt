@@ -1,0 +1,61 @@
+library whitakerLib (v0.4.1)
+captures captures (102 books)
+256122 spellings, 4663396 tokens
+
+  maps: every field WORDS shows is equal    249342 spellings ( 97.35%)   4643728 tokens ( 99.58%)
+  maps but for gaps                              0 spellings (  0.00%)         0 tokens (  0.00%)
+  differs                                     6780 spellings (  2.65%)     19668 tokens (  0.42%)
+    of which WORDS used a trick               6778 spellings (  2.65%)     19665 tokens (  0.42%)
+
+field (lines)                equal   differs not returned   spellings    tokens
+  stem                      574686        34            0          17        26
+  ending                    574695        25            0          12        16
+  part                      574702        18            0          11        17
+  declension/conjugation    574693        27            0          15        22
+  grammar                   574695        25            0          14        21
+  inflection labels         574716         4            0           4         7
+  form                      286568        17            0          14        19
+  age                       286584         1            0           1         2
+  area                      286577         8            0           7         9
+  geography                 286585         0            0           0         0
+  frequency                 286569        16            0          12        18
+  source                    286577         8            0           7        10
+  entry labels              286573        12            0           8        10
+  principal parts           286563        22            0          16        23
+  dictionary ref            286563        22            0          16        23
+  meaning                   358714        27            0          17        26
+  unknown                    34014         0            0           0         0
+  addon                      45626         0            0           0         0
+  addon kind                 45626         0            0           0         0
+  trimmed                    12351         0            0           0         0
+  route                      18832         0            0           0         0
+  numeral meaning              916         0            0           0         0
+
+lines without a match     Ada only spellings    tokens    lib only spellings    tokens
+  inflection                 38759      6744     19593          74        11        13
+  form                       19124      6678     19395          38         7        11
+  meaning                    21404      6742     19589         143        18        26
+  addon                        458       443       819          28        17        25
+  unknown                        2         2         3        6688      6688     19494
+  route                          0         0         0          78        60       105
+  trimmed                     6706      6706     19418           1         1         3
+
+gaps: fields WORDS shows that the library does not return yet
+  ending                    0 lines       0 spellings        0 tokens  the inflection after the stem
+  inflection-label          0 lines       0 spellings        0 tokens  an inflection's age/frequency (Early, uncommon)
+  principal-parts           0 lines       0 spellings        0 tokens  the dictionary form before the part
+  dictionary-ref            0 lines       0 spellings        0 tokens  the entry's file and number (GEN>(2810))
+  route                 13448 lines    6749 spellings    19600 tokens  the trick or route WORDS took (Syncope, Two words)
+  trimmed                   0 lines       0 spellings        0 tokens  that rarer readings were left out (*)
+
+read through WORDS' printing (the same value, not a difference)
+  spelling-fold         44503 lines   17312 spellings   348878 tokens  WORDS matches j as i and v as u, in any case
+  meaning-bar               0 lines       0 spellings        0 tokens  WORDS' Trim_Bar strips a continuation's leading |
+  meaning-width         17359 lines   16343 spellings   449780 tokens  WORDS shows the first 79 characters of a meaning
+  person-zero            8359 lines    8055 spellings   161309 tokens  WORDS prints a verb's person 0 (INF 0 X), whitaker_describe leaves it out
+  deponent-voice        15691 lines    7465 spellings    87787 tokens  WORDS blanks a deponent's voice field, whatever it holds: not shown, not compared
+  input-too-long            7 lines       7 spellings        7 tokens  a word over the library's 24 letters: WORDS says UNKNOWN, the library InputTooLong, both no reading
+  the library gives each record its own codes; WORDS prints one form line for records with the same dictionary form, so the others' are checked against WORDS' records
+
+self-check: Dictionary_Form rebuilt from WORDS' record for 305710 form lines; 0 differ (0 distinct)
+report: record-0.4.1

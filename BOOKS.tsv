@@ -1,0 +1,103 @@
+book	words	author	title
+phi0119.phi012	13128	Plautus, Titus Maccius	Miles Gloriosus
+phi0119.phi015	11364	Plautus, Titus Maccius	Poenulus
+phi0119.phi016	11924	Plautus, Titus Maccius	Pseudolus
+phi0119.phi017	12500	Plautus, Titus Maccius	Rudens
+phi0134.phi002	10988	Terence	Heautontimorumenos
+phi0426.phi001	13006	Pseudo-Caesar	De Bello Africo
+phi0448.phi001	51314	Julius Caesar	Gallic War
+phi0448.phi002	32344	Julius Caesar	Civil War
+phi0472.phi001	12869	Catullus, C. Valerius	Carmina
+phi0474.phi002	13343	Cicero, Marcus Tullius	Pro S. Roscio Amerino
+phi0474.phi005	100518	Cicero, Marcus Tullius	In C. Verrem
+phi0474.phi010	20936	Cicero, Marcus Tullius	Pro A. Cluentio
+phi0474.phi011	13918	Cicero, Marcus Tullius	De Lege Agraria
+phi0474.phi013	12730	Cicero, Marcus Tullius	In Catilinam
+phi0474.phi017	10931	Cicero, Marcus Tullius	Pro L. Flacco
+phi0474.phi020	15150	Cicero, Marcus Tullius	De Domo Sua Ad Pontifices
+phi0474.phi022	16827	Cicero, Marcus Tullius	Pro P. Sestio
+phi0474.phi027	10904	Cicero, Marcus Tullius	In L. Calpurnium Pisonem
+phi0474.phi028	11643	Cicero, Marcus Tullius	Pro Cn. Plancio
+phi0474.phi035	52665	Cicero, Marcus Tullius	Philippicae
+phi0474.phi036	31900	Cicero, Marcus Tullius	De Inventione
+phi0474.phi037	61862	Cicero, Marcus Tullius	On Oratory
+phi0474.phi039	25088	Cicero, Marcus Tullius	Brutus
+phi0474.phi040	18368	Cicero, Marcus Tullius	Orator
+phi0474.phi043	22017	Cicero, Marcus Tullius	De Republica
+phi0474.phi046	17938	Cicero, Marcus Tullius	Lucullus
+phi0474.phi048	47134	Cicero, Marcus Tullius	de Finibus Bonorum et Malorum
+phi0474.phi049	47672	Cicero, Marcus Tullius	Tusculanae Disputationes
+phi0474.phi050	36036	Cicero, Marcus Tullius	De Natura Deorum
+phi0474.phi053	28422	Cicero, Marcus Tullius	De Divinatione
+phi0474.phi055	33913	Cicero, Marcus Tullius	De Officiis
+phi0474.phi056	121323	Cicero, Marcus Tullius	Letters to his Friends
+phi0474.phi057	127021	Cicero, Marcus Tullius	Letters to Atticus
+phi0474.phi058	18659	Cicero, Marcus Tullius	Letters to his brother Quintus
+phi0478.phi003	4358	Quintus Tullius Cicero	Commentariolum Petitionis
+phi0550.phi001	48752	Lucretius	De Rerum Natura
+phi0588.abo025	3614	Nepos, Cornelius	Atticus
+phi0620.phi001	25312	Propertius, Sextus	Elegiae
+phi0631.phi002	21234	Sallust	Bellum Iugurthinum
+phi0660.phi001	12366	Tibullus	Elegiae
+phi0690.phi002	14154	P. Vergilius Maro (Virgil)	Georgics
+phi0690.phi003	63398	P. Vergilius Maro (Virgil)	Aeneid
+phi0692.phi007	3470	Appendix Vergiliana	Ciris
+phi0836.phi002	104635	Celsus, Aulus Cornelius	De Medicina
+phi0845.phi002	78936	Columella, Lucius Junius Moderatus	Res Rustica
+phi0860.phi001	74178	Curtius Rufus, Quintus	Historiarum Alexandri Magni
+phi0893.phi001	13292	Horace	Carmina
+phi0893.phi004	14358	Horace	Satires
+phi0914.phi001	525238	Titus Livius (Livy)	Ab urbe condita
+phi0917.phi001	52964	Lucan	Civil War
+phi0959.phi001	15635	Ovid	Amores
+phi0959.phi002	25608	Ovid	Epistulae
+phi0959.phi004	14918	Ovid	Ars Amatoria
+phi0959.phi006	77643	Ovid	Metamorphoses
+phi0959.phi007	31186	Ovid	Fasti
+phi0959.phi008	22807	Ovid	Tristia
+phi0959.phi009	20753	Ovid	Ex Ponto
+phi0969.phi001	4528	Persius	Saturae
+phi0972.phi001	30430	Petronius Arbiter	Satyricon
+phi0975.phi001	11552	Phaedrus	Fabulae
+phi0978.phi001	406025	Pliny, the Elder	Naturalis Historia
+phi1002.phi001	171900	Quintilian	Institutio Oratoria
+phi1014.phi001	67352	Seneca the Elder	Controversiae
+phi1014.phi002	21735	Seneca the Elder	Excerpta Controversiae
+phi1017.phi009	11266	Seneca, Lucius Annaeus	Hercules Oetaeus
+phi1017.phi013	45483	Seneca, Lucius Annaeus	De Beneficiis
+phi1017.phi015	119524	Seneca, Lucius Annaeus	Epistulae
+phi1020.phi001	62503	Statius, P. Papinius (Publius Papinius)	Thebais
+phi1020.phi002	25190	Statius, P. Papinius (Publius Papinius)	Silvae
+phi1035.phi001	37219	Valerius Flaccus, Gaius	Argonautica
+phi1038.phi001	80130	Valerius Maximus	Facta et Dicta Memorabilia
+phi1056.phi001	57247	Vitruvius Pollio	On Architecture
+phi1212.phi001	21686	Apuleius	Apologia
+phi1212.phi002	53358	Apuleius	Metamorphoses
+phi1242.phi001	26562	Florus, Lucius Annaeus	Epitome Rerum Romanorum
+phi1254.phi001	114144	Gellius, Aulus	Noctes Atticae
+phi1276.phi001	24913	Juvenal	Saturae
+phi1294.phi002	58314	Martial	Epigrammata
+phi1318.phi001	66661	Pliny, the Younger	Epistulae
+phi1345.phi001	76566	Silius Italicus, Tiberius Catius	Punica
+phi1348.abo012	13850	Suetonius	Divus Augustus
+phi1351.phi004	51403	Tacitus, Cornelius	Historiae
+phi1351.phi005	88836	Tacitus, Cornelius	Annales
+phi2003.phi001	15694	Apicius	De Re Coquinaria
+phi2331.phi018	10693	Scriptores Historiae Augustae	Alexander Severus
+stoa0023.stoa001	129975	Ammianus Marcellinus	Res Gestae
+stoa0040.stoa011	47144	Augustine, Saint	Epistulae
+stoa0045.stoa011	10432	Ausonius, Decimus Magnus	Epistulae
+stoa0054.stoa006	80291	?	?
+stoa0058.stoa001	24595	Boethius	De consolatione philosophiae
+stoa0079.stoa001	15901	Cato, Marcus Porcius	De agricultura
+stoa0089.stoa001	8615	Claudian	Carminum minorum corpusculum
+stoa0162.stoa004	43834	Jerome, Saint	Epistolae
+stoa0203.stoa001	11600	Minucius Felix, Marcus	Octavius
+stoa0238.stoa001	17665	Prudentius	Liber Peristephanon
+stoa0238.stoa007	12028	Prudentius	Contra Orationem Symmachia
+stoa0255.stoa010	22316	Seneca, Lucius Annaeus	De Ira
+stoa0261.stoa001	22529	Sidonius Apollinaris	Carmina
+stoa0261.stoa002	48831	Sidonius Apollinaris	Epistulae
+stoa0275.stoa009	19969	Tertullian	Apologeticum
+phi0119.phi001	10132	Plautus, Titus Maccius	Amphitruo
+phi1017.phi001	7611	Seneca, Lucius Annaeus	Hercules Furens

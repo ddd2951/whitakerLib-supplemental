@@ -1,0 +1,13 @@
+rule	kind	lines	spellings	tokens	why	examples
+ending	gap	0	0	0	the inflection after the stem	
+inflection-label	gap	0	0	0	an inflection's age/frequency (Early, uncommon)	
+principal-parts	gap	0	0	0	the dictionary form before the part	
+dictionary-ref	gap	0	0	0	the entry's file and number (GEN>(2810))	
+route	gap	13448	6749	19600	the trick or route WORDS took (Syncope, Two words)	abannisque abanta abantem abantia abantiades abantias abasis abbat
+trimmed	gap	0	0	0	that rarer readings were left out (*)	
+spelling-fold	reading	44503	17312	348878	WORDS matches j as i and v as u, in any case	a abactumve abba abdicaueris abdicauerunt abdicaui abdicauit abditisue
+meaning-bar	reading	0	0	0	WORDS' Trim_Bar strips a continuation's leading |	
+meaning-width	reading	17359	16343	449780	WORDS shows the first 79 characters of a meaning	abligurrisset abligurriuit aboleatur abolebantur abolebis abolebitur abolenda abolendae
+person-zero	reading	8359	8055	161309	WORDS prints a verb's person 0 (INF 0 X), whitaker_describe leaves it out	abali abalienari abalienarier abalienasse abdere abdi abdicare abdicari
+deponent-voice	reading	15691	7465	87787	WORDS blanks a deponent's voice field, whatever it holds: not shown, not compared	ablabi abominatum aboriantur aboriendi aboriri abortae aborti abortum
+input-too-long	reading	7	7	7	a word over the library's 24 letters: WORDS says UNKNOWN, the library InputTooLong, both no reading	eosdemiuvencosetquattuoriugerum ipsaeautemspicaemeliusfustibuscuduntur praesentiumcolonorumnostrapromiserimus subductisupercilicarptores undiqueversicoloribuspomis veteresarmentoprobaverunt ythalonimualoniuthsicorathi

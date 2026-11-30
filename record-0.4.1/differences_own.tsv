@@ -1,0 +1,187 @@
+tokens	spellings	lines	difference	examples
+105	60	78	library only route	abicumque amasim amisus asamus atili atina atinae atinam
+15	9	9	library only addon: que TACKON	abicumque bacchaeque doneque ioniusque medusque patraeque rususque tereusque
+15	9	9	library only meaning: -que = and (enclitic, translated before attached word); completes plerus/uter;	abicumque bacchaeque doneque ioniusque medusque patraeque rususque tereusque
+5	4	4	library only addon: ne TACKON	cynopaene misene rusone tudine
+5	4	4	library only meaning: -ne = is it not that (enclitic); or ...(introduces a question or alternative);	cynopaene misene rusone tudine
+4	3	3	library only reading: ADJ 1 1 ABL S F POS	pilula roboraria seconda
+4	3	3	library only reading: ADJ 1 1 ACC P N POS	pilula roboraria seconda
+4	3	3	library only reading: ADJ 1 1 NOM P N POS	pilula roboraria seconda
+4	3	3	library only reading: ADJ 1 1 NOM S F POS	pilula roboraria seconda
+4	3	3	library only reading: ADJ 1 1 VOC P N POS	pilula roboraria seconda
+4	3	3	library only reading: ADJ 1 1 VOC S F POS	pilula roboraria seconda
+3	2	2	Ada only unknown	pilula seconda
+3	1	1	form: form -ADV +N M; area -X +D; source -X +O; principal parts -neque +tonos, toni; dictionary ref -GEN>(27827) +GEN>(37384);	doneque
+3	1	1	form: form -V (1st) TRANS +N (2nd) M; area -X +D; frequency -A +C; principal parts -do, dare, dedi, datus +tonus, toni; dictionary ref -GEN>(15587) +GEN>(37382);	doneque
+3	1	1	form: frequency -A +B; principal parts -equus, equi +truncus, trunci; dictionary ref -GEN>(19309) +GEN>(37900);	truncaeque
+3	1	1	inflection: stem -d +ton; ending -o +e; part -V +N; declension/conjugation -1 1 +2 1; grammar -PRES ACTIVE IND 1 S +VOC S M;	doneque
+3	1	1	inflection: stem -equ +trunc;	truncaeque
+3	1	1	inflection: stem -ilic +illic; part -NUM +ADV; declension/conjugation -2 0 +; grammar -X X X CARD +POS; inflection labels -infreq +;	ilic
+3	1	1	inflection: stem -neque +ton; ending - +e; part -ADV +N; declension/conjugation - +2 6; grammar -POS +VOC S M;	doneque
+3	1	1	library only form: ADV [XXXBX] 	ilic
+3	2	2	library only reading: N 1 1 ABL S F	pilula seconda
+3	2	2	library only reading: N 1 1 NOM S F	pilula seconda
+3	2	2	library only reading: N 1 1 VOC S F	pilula seconda
+3	2	2	library only reading: N 2 2 ACC P N	pilula seconda
+3	2	2	library only reading: N 2 2 NOM P N	pilula seconda
+3	2	2	library only reading: N 2 2 VOC P N	pilula seconda
+3	2	2	library only reading: N 3 1 ABL S M	cynopaene patraeque
+3	1	1	library only trimmed	ilic
+3	1	1	meaning: meaning -148 as ill-formed ROMAN NUMERAL?; +in that place, there, over there;;	ilic
+3	1	1	meaning: meaning -give; dedicate; sell; pay; grant/bestow/impart/offer/lend; devote; allow; make; +tone, pitch (sound), note; interval; musical scale; astronomical measure;;	doneque
+3	1	1	meaning: meaning -horse; steed; +trunk (of a tree);;	truncaeque
+3	1	1	meaning: meaning -nor [neque..neque=>neither..nor; neque solum..sed etiam=>not only..but also]; +tone/degree of light/shade; strain, tension; peal of thunder (from tono?);;	doneque
+3	1	1	meaning: meaning -nor; and not, not, neither; +tone, pitch (sound), note; interval; musical scale; astronomical measure;;	doneque
+3	1	1	meaning: meaning -surrender/give over; send to die; ascribe/attribute; give birth/produce; utter; +tone/degree of light/shade; strain, tension; peal of thunder (from tono?);;	doneque
+2	1	1	form: form - +V (3rd); principal parts - +mitto, mittere, misi, missus; dictionary ref -GEN>(18856) +GEN>(27090);	misene
+2	1	1	form: form -ADJ +N (2nd) M; age -X +F; frequency -B +D; source -X +B; entry labels - +Medieval lesser; principal parts -mi +missus, missi; dictionary ref -UNI>(54) +GEN>(27065);	misene
+2	2	2	form: form -N (1st) F +N (3rd) N; area -X +A; frequency -I +A; entry labels -inscript +; principal parts -aria, ariae +robur, roboris; dictionary ref -GEN>(4723) +GEN>(33766);	roboraria roborarium
+2	1	1	form: form -N (2nd) M +N (3rd) M; principal parts -equus, equi +pater, patris; dictionary ref -GEN>(19309) +GEN>(29481);	patraeque
+2	1	1	form: form -V (3rd) +ADJ; frequency -B +D; entry labels - +lesser; principal parts -tero, terere, trivi, tritus +terreus, terrea, terreum; dictionary ref -GEN>(37066) +GEN>(37106);	tereusque
+2	2	2	form: frequency -F +A; entry labels -veryrare +; principal parts -robor, roburis +robur, roboris; dictionary ref -GEN>(33763) +GEN>(33766);	roboraria roborarium
+2	2	4	inflection: stem -ari +roborari;	roboraria roborarium
+2	1	1	inflection: stem -equ +patr; declension/conjugation -2 1 +3 1; grammar -VOC S M +LOC S M;	patraeque
+2	1	1	inflection: stem -m +mis; ending -i +isse; part -PRON +V; declension/conjugation -5 1 +3 1; grammar -VOC P C +PERF ACTIVE INF X; inflection labels -Late +;	misene
+2	1	1	inflection: stem -m +miss; ending -i +e; part -PRON +VPAR; declension/conjugation -5 1 +3 1; grammar -VOC S C +VOC S M PERF PASSIVE PPL;	misene
+2	1	1	inflection: stem -mi +miss; ending - +e; part -ADJ +N; declension/conjugation -1 1 +2 1; grammar -VOC S M POS +VOC S M;	misene
+2	1	1	inflection: stem -ter +terre; ending -e +us; part -V +ADJ; declension/conjugation -3 1 +1 1; grammar -PRES ACTIVE IMP 2 S +NOM S M POS;	tereusque
+2	2	4	library only addon: ar SUFFIX	roboraria roborarium
+2	2	7	library only addon: ari SUFFIX	roboraria roborarium
+2	1	3	library only addon: ul SUFFIX	pilula
+2	1	3	library only form: N (1st) F [XXXBO] 	pilula
+2	1	3	library only form: N (2nd) M [XWXEO] uncommon	pilula
+2	1	3	library only form: N (2nd) N [XWXBO] 	pilula
+2	2	11	library only form: N (3rd) N [AAXAO] Archaic	roboraria roborarium
+2	2	7	library only form: N (3rd) N [XAXAO] 	roboraria roborarium
+2	2	2	library only form: V (1st) [XXXDX] lesser	roboraria roborarium
+2	1	1	library only form: V (3rd) [XXXAX] 	misene
+2	1	3	library only meaning: "chief"; [primipilus/primi pili centurio => first/primary centurion of legion];	pilula
+2	2	2	library only meaning: -arium, -ary; place where;	roboraria roborarium
+2	2	2	library only meaning: -ary; of a, pertaining to a; (-like?);	roboraria roborarium
+2	1	1	library only meaning: -ulus; of a, pertaining to a, in a condition of, in a state of;	pilula
+2	1	3	library only meaning: ball (play/decorative); sphere; mortar, vessel in which things are pounded;	pilula
+2	2	2	library only meaning: give physical/moral strength to; reinforce; strengthen, make more effective;	roboraria roborarium
+2	1	3	library only meaning: hair; bit/whit (thing of minimal size/value); hair shirt/garment (pl.) (L+S);	pilula
+2	1	3	library only meaning: javelin, heavy iron-tipped throwing spear; pike;	pilula
+2	1	2	library only meaning: little, small, -let (Diminutive) target is of gender of root => decl;	pilula
+2	2	22	library only meaning: mainstay/bulwark, source of strength; stronghold, position of strength;	roboraria roborarium
+2	2	2	library only meaning: means/instrument/place for special purpose of N/V (calco/calcar - tread/spur);	roboraria roborarium
+2	2	22	library only meaning: military strength/might/power; heart, main strength, strongest element;	roboraria roborarium
+2	2	18	library only meaning: oak (tree/timber/trunk/club/post/cell); tough core; resolve/purpose; B:tetanus;	roboraria roborarium
+2	2	2	library only meaning: of, pertaining/belonging to; connected with; derived from; made of; -like;	roboraria roborarium
+2	1	3	library only meaning: pestle, pounding tool; [~ graecum => mechanical pounder];	pilula
+2	2	2	library only meaning: place where (argent.aria = money place, bank); female agent (rare);	roboraria roborarium
+2	1	1	library only meaning: send, throw, hurl, cast; let out, release, dismiss; disregard;	misene
+2	1	3	library only meaning: squared pillar; pier, pile; low pillar monument; funerary monument w/cavity;	pilula
+2	2	22	library only meaning: strength/firmness/solidity; vigor, robustness; potency, force, effectiveness;	roboraria roborarium
+2	1	1	library only reading: N 3 1 DAT S M	patraeque
+2	1	1	meaning: meaning -I, me (PERS); myself (REFLEX); +send, throw, hurl, cast; let out, release, dismiss; disregard;;	misene
+2	1	1	meaning: meaning -horse; steed; +father; [pater familias, patris familias => head of family/household];;	patraeque
+2	1	1	meaning: meaning -my, mine; +messenger; legate;;	misene
+2	2	2	meaning: meaning -oak (tree/timber); tough core; strength; vigor; resolve; +oak (tree/timber/trunk/club/post/cell); tough core; resolve/purpose; B:tetanus;;	roboraria roborarium
+2	2	2	meaning: meaning -open space; park, playground; plot; threshing floor; courtyard; site; bald spot +oak (tree/timber/trunk/club/post/cell); tough core; resolve/purpose; B:tetanus;;	roboraria roborarium
+2	1	1	meaning: meaning -rub, wear away, wear out; tread; +one born of the earth;;	tereusque
+1	1	1	form: area -E +X; frequency -I +A; source -O +X; entry labels -inscript +; principal parts -dinus, dina, dinum +tutus, tuta -um, tutior -or -us, tutissimus -a -um; dictionary ref -GEN>(17919) +GEN>(38029);	tudine
+1	1	1	form: area -X +E; frequency -A +C; source -X +O; principal parts -equus, equi +Bacchus, Bacchi; dictionary ref -GEN>(19309) +GEN>(5978);	bacchaeque
+1	1	1	form: form -ADV +ADJ; frequency -A +D; entry labels - +lesser; principal parts -usque +Junius, Junia, Junium; dictionary ref -GEN>(38288) +GEN>(25021);	ioniusque
+1	1	1	form: form -ADV +ADJ; source -S +O; principal parts -susque +russus, russa, russum; dictionary ref -GEN>(36683) +GEN>(33899);	rususque
+1	1	1	form: form -ADV +N (4th) M; principal parts -usque +metus, metus; dictionary ref -GEN>(38288) +GEN>(26848);	medusque
+1	1	1	form: form -INTERJ +N (3rd) N; frequency -A +D; entry labels - +lesser; principal parts -Io +jus, juris; dictionary ref -GEN>(24725) +GEN>(25047);	iosue
+1	1	1	form: form -N (2nd) M +ADJ; source -X +O; principal parts -sonus, soni +russus, russa, russum; dictionary ref -GEN>(35434) +GEN>(33899);	rusone
+1	1	1	form: form -N (3rd) F +ADJ; area -E +X; frequency -C +D; source -S +X; entry labels - +lesser; principal parts -Ion, Ionis +junior, junior, junius; dictionary ref -GEN>(24729) +GEN>(25020);	ioniusque
+1	1	1	form: form -N F +V (2nd) DEP; frequency -F +D; source -S +X; entry labels -veryrare +lesser; principal parts -dine, dines +tueor, tueri, tutus sum; dictionary ref -GEN>(17918) +GEN>(37912);	tudine
+1	1	1	form: form -N N +N (3rd) M; area -B +A; frequency -I +N; entry labels -inscript +Pliny; principal parts -cynon, cyni +cynops, cynopis; dictionary ref -GEN>(15493) +GEN>(15520);	cynopaene
+1	1	1	form: form -V INTRANS +N (3rd) M; frequency -A +B; principal parts -abeo, abire, abivi(ii), abitus +apex, apicis; dictionary ref -GEN>(59) +GEN>(3954);	abicumque
+1	1	1	inflection: stem -abi +apic; ending - +um; part -V +N; declension/conjugation -6 1 +3 1; grammar -PRES ACTIVE IMP 2 S +GEN P M;	abicumque
+1	1	1	inflection: stem -cyn +cynop; ending -o +e; declension/conjugation -2 8 +3 1; grammar -ABL S N +DAT S M; inflection labels - +Early;	cynopaene
+1	1	1	inflection: stem -cyn +cynop; ending -o +e; declension/conjugation -2 8 +3 1; grammar -DAT S N +LOC S M;	cynopaene
+1	1	1	inflection: stem -din +tut; ending -e +i; grammar -VOC S M POS +GEN S M POS;	tudine
+1	1	1	inflection: stem -din +tut; ending -e +i; part -N +VPAR; declension/conjugation -1 6 +2 1; grammar -ABL S F +NOM P M PERF PPL;	tudine
+1	1	1	inflection: stem -din +tut; ending -e +i; part -N +VPAR; declension/conjugation -1 6 +2 1; grammar -NOM S F +GEN S M PERF PPL;	tudine
+1	1	1	inflection: stem -din +tut; ending -e +i; part -N +VPAR; declension/conjugation -1 6 +2 1; grammar -VOC S F +GEN S N PERF PPL;	tudine
+1	1	1	inflection: stem -equ +Bacch;	bacchaeque
+1	1	1	inflection: stem -io +jus; part -INTERJ +N; declension/conjugation - +3 2; grammar - +NOM S N;	iosue
+1	1	1	inflection: stem -ion +juni; ending -i +us; part -N +ADJ; declension/conjugation -3 1 +0 0; grammar -DAT S F +VOC S N COMP;	ioniusque
+1	1	1	inflection: stem -ion +juni; ending -i +us; part -N +ADJ; declension/conjugation -3 1 +0 0; grammar -LOC S F +NOM S N COMP; inflection labels -Early +;	ioniusque
+1	1	1	inflection: stem -robor +roborari; ending - +a; declension/conjugation -3 2 +2 2; grammar -ACC S N +ACC P N;	roboraria
+1	1	1	inflection: stem -robor +roborari; ending - +a; declension/conjugation -3 2 +2 2; grammar -NOM S N +NOM P N;	roboraria
+1	1	1	inflection: stem -robor +roborari; ending - +a; declension/conjugation -3 2 +2 2; grammar -VOC S N +VOC P N;	roboraria
+1	1	3	inflection: stem -robor +roborari; ending - +um; declension/conjugation -3 2 +2 2;	roborarium
+1	1	1	inflection: stem -son +russ; ending -e +o; part -N +ADJ; declension/conjugation -2 1 +1 1; grammar -VOC S M +DAT S M POS;	rusone
+1	1	1	inflection: stem -susque +russ; ending - +us; part -ADV +ADJ; declension/conjugation - +1 1; grammar -POS +NOM S M POS;	rususque
+1	1	1	inflection: stem -usque +Juni; ending - +us; part -ADV +ADJ; declension/conjugation - +1 1; grammar -POS +NOM S M POS;	ioniusque
+1	1	1	inflection: stem -usque +met; ending - +us; part -ADV +N; declension/conjugation - +4 1; grammar -POS +NOM S M;	medusque
+1	1	1	library only addon: ue TACKON	iosue
+1	1	1	library only form: ADJ [XXXAX] 	seconda
+1	1	1	library only form: N (1st) F [XXXDS] lesser	seconda
+1	1	1	library only form: N (2nd) M [XAXNO] Pliny	bacchaeque
+1	1	1	library only form: N (2nd) N [XXXCS] 	seconda
+1	1	1	library only form: NUM [XXXAX] 	seconda
+1	1	1	library only form: V (1st) TRANS [XXXCO] 	seconda
+1	1	1	library only form: V (3rd) DEP [XXXAO] 	seconda
+1	1	1	library only meaning: -er; -ist; dealer in thing, maker/artisan (argent.arius = money/silver changer);	roborarium
+1	1	1	library only meaning: -ve = or if you will (enclitic); or as you please; or; rare	iosue
+1	1	1	library only meaning: 2th - (ORD, 'in series'); (a/the) 2th (part) (fract w/pars?);	seconda
+1	1	1	library only meaning: after-birth (pl.); second/inferior parts;	seconda
+1	1	1	library only meaning: favorable, fair (wind/current); fortunate, propitious; smooth, w/the grain;	seconda
+1	1	1	library only meaning: follow; escort/attend/accompany; aim at/reach after/strive for/make for/seek;	seconda
+1	1	1	library only meaning: good luck/fortune (pl.), success; favorable circumstances;	seconda
+1	1	1	library only meaning: kind of sea-fish (myxon L+S);	bacchaeque
+1	1	1	library only meaning: make conditions favorable (winds/deities), favor; adjust, adapt; prosper;	seconda
+1	1	1	library only meaning: next, following; second; substituted; secondary/inferior; subordinate;	seconda
+1	1	1	library only meaning: second (measure of time);	seconda
+1	1	1	library only meaning: support/back/side with; obey, observe; pursue/chase; range/spread over; attain;	seconda
+1	1	1	library only reading: ADJ 0 0 ACC S N COMP	ioniusque
+1	1	1	library only reading: ADJ 1 1 ABL S M POS	rusone
+1	1	1	library only reading: ADJ 1 1 ABL S N POS	rusone
+1	1	1	library only reading: ADJ 1 1 ACC S M POS	roborarium
+1	1	1	library only reading: ADJ 1 1 ACC S N POS	roborarium
+1	1	1	library only reading: ADJ 1 1 DAT S N POS	rusone
+1	1	1	library only reading: ADJ 1 1 GEN S N POS	tudine
+1	1	1	library only reading: ADJ 1 1 NOM P M POS	tudine
+1	1	1	library only reading: ADJ 1 1 NOM S N POS	roborarium
+1	1	1	library only reading: ADJ 1 1 VOC P M POS	tudine
+1	1	1	library only reading: ADJ 1 1 VOC S N POS	roborarium
+1	1	1	library only reading: ADJ 3 2 ACC P N POS	roboraria
+1	1	1	library only reading: ADJ 3 2 GEN P X POS	roborarium
+1	1	1	library only reading: ADJ 3 2 NOM P N POS	roboraria
+1	1	1	library only reading: ADJ 3 2 VOC P N POS	roboraria
+1	1	1	library only reading: N 2 1 ACC S M	roborarium
+1	1	1	library only reading: N 3 2 ACC S N	iosue
+1	1	1	library only reading: N 3 2 VOC S N	iosue
+1	1	1	library only reading: N 3 4 ACC P N	roboraria
+1	1	1	library only reading: N 3 4 GEN P N	roborarium
+1	1	1	library only reading: N 3 4 NOM P N	roboraria
+1	1	1	library only reading: N 3 4 VOC P N	roboraria
+1	1	1	library only reading: N 4 1 ACC P M	medusque
+1	1	1	library only reading: N 4 1 GEN S M	medusque
+1	1	1	library only reading: N 4 1 NOM P M	medusque
+1	1	1	library only reading: N 4 1 VOC P M	medusque
+1	1	1	library only reading: N 4 1 VOC S M	medusque
+1	1	1	library only reading: NUM 1 2 ABL S F ORD	seconda
+1	1	1	library only reading: NUM 1 2 ACC P N ORD	seconda
+1	1	1	library only reading: NUM 1 2 NOM P N ORD	seconda
+1	1	1	library only reading: NUM 1 2 NOM S F ORD	seconda
+1	1	1	library only reading: NUM 1 2 VOC P N ORD	seconda
+1	1	1	library only reading: NUM 1 2 VOC S F ORD	seconda
+1	1	1	library only reading: V 1 1 PRES ACTIVE IMP 2 S	seconda
+1	1	1	library only reading: VPAR 2 1 VOC P M PERF PASSIVE PPL	tudine
+1	1	1	library only reading: VPAR 3 1 ABL S F FUT PASSIVE PPL	seconda
+1	1	1	library only reading: VPAR 3 1 ACC P N FUT PASSIVE PPL	seconda
+1	1	1	library only reading: VPAR 3 1 NOM P N FUT PASSIVE PPL	seconda
+1	1	1	library only reading: VPAR 3 1 NOM S F FUT PASSIVE PPL	seconda
+1	1	1	library only reading: VPAR 3 1 VOC P N FUT PASSIVE PPL	seconda
+1	1	1	library only reading: VPAR 3 1 VOC S F FUT PASSIVE PPL	seconda
+1	1	1	meaning: meaning -Isis; daughter of Inachus; +younger (COMP of juvenis);;	ioniusque
+1	1	1	meaning: meaning -Yo!; Hurrah! (ritual exclamation of strong emotion/joy); Ho!; Look!; Quick!; +gravy; broth; soup; sauce;;	iosue
+1	1	1	meaning: meaning -all the way, right on; all the time, continuously, at every point, always; +June (month/mensis understood); abb. Jun.;;	ioniusque
+1	1	1	meaning: meaning -all the way, right on; all the time, continuously, at every point, always; +fear, anxiety; dread, awe; object of awe/dread;;	medusque
+1	1	1	meaning: meaning -at any time; -ever, -soever; appended to give generalized/indefinite force; +long mark over vowel; outlines of letters, letter; least particle, speck;;	abicumque
+1	1	1	meaning: meaning -depart, go away; go off, go forth; pass away, die, disappear; be changed; +point, top, summit; cap, crown; conical priest cap; highest honor;;	abicumque
+1	1	1	meaning: meaning -divine; godlike; (divinus in inscription); +safe, prudent; secure; protected;;	tudine
+1	1	1	meaning: meaning -his men (pl.), his friends; +law; legal system; code; right; duty; justice; court; binding decision; oath;;	iosue
+1	1	1	meaning: meaning -horse; steed; +Bacchus, god of wine/vine; the vine, wine;;	bacchaeque
+1	1	1	meaning: meaning -kind of eye-salve; +marine animal (unidentified); plant dog's eye (L+S);;	cynopaene
+1	1	1	meaning: meaning -noise, sound; +red; (warm/brownish shade); red-haired (person);;	rusone
+1	1	1	meaning: meaning -up and; [susque deque => up and down]; +red; (warm/brownish shade); red-haired (person);;	rususque
+1	1	1	meaning: meaning -whirlwind; vortex; +see, look at; protect, watch; uphold;;	tudine
