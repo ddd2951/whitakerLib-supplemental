@@ -23,6 +23,8 @@ agree with WORDS.
 Each folder has its own licence.
 
 - `words-5dd8ca5/` is the version of WORDS I compared against, with my 19 fixes, under WORDS' own licence.
+- `words-data/` is WORDS' data as whitakerLib builds from it since 0.4.1, with every change listed in
+  `WORDS_CHANGES.md`, under WORDS' own licence.
 - `oracle/` is the tool I used to do the comparisons, under EUPL 1.2 like the library.
 - `BOOKS.tsv` lists the 102 books.
 - `CAPTURES.sha256` holds the hash of WORDS' output for each book.
